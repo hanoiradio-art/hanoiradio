@@ -1,0 +1,6 @@
+{
+  "name": "Hanoi Radio",
+  "description": "Rock & Under de Rosario, Argentina. Radio en vivo vía Zeno.FM, agenda independiente y chat terminal privado sin registro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

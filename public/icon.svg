@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Hanoi Radio HR">
+  <rect width="512" height="512" fill="#000000" />
+  <rect x="8" y="8" width="496" height="496" fill="none" stroke="#242424" stroke-width="6" />
+  <rect x="52" y="64" width="180" height="18" fill="#FF0055" />
+  <rect x="418" y="56" width="42" height="42" fill="#FF0055" />
+  <!-- H -->
+  <rect x="52" y="114" width="46" height="284" fill="#E6E2D8" />
+  <rect x="186" y="114" width="46" height="284" fill="#E6E2D8" />
+  <rect x="52" y="232" width="180" height="46" fill="#E6E2D8" />
+  <!-- R -->
+  <rect x="272" y="114" width="46" height="284" fill="#E6E2D8" />
+  <rect x="272" y="114" width="166" height="46" fill="#E6E2D8" />
+  <rect x="272" y="232" width="166" height="46" fill="#E6E2D8" />
+  <rect x="394" y="114" width="46" height="164" fill="#E6E2D8" />
+  <polygon points="328,270 378,270 456,398 402,398" fill="#E6E2D8" />
+</svg>
